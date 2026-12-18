@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartClick — Phần mềm Auto Click &amp; Macro miễn phí cho Windows</title>
+  <meta name="description" content="Tải SmartClick miễn phí: công cụ Auto Click và Record &amp; Playback Macro gọn nhẹ, chính xác đến từng mili-giây cho Windows 10/11." />
+  <link rel="icon" type="image/x-icon" href="assets/smartclick_logo.ico" />
+  <link rel="icon" type="image/png" href="assets/smartclick_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SmartClick Trang chủ">
+        <span class="brand-icon">
+          <img src="assets/smartclick_logo.png" alt="Logo SmartClick" width="32" height="32" class="brand-logo-img" />
+        </span>
+        <span class="brand-name">Smart<span>Click</span></span>
+        <span class="version-badge">v2.4.0</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#features">Tính năng</a>
+        <a href="#preview">Giao diện</a>
+        <a href="#download">Tải xuống</a>
+        <a href="#guide">Hướng dẫn</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#download" class="btn btn-neon btn-sm">Tải miễn phí</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#features">Tính năng</a>
+      <a href="#preview">Giao diện</a>
+      <a href="#download">Tải xuống</a>
+      <a href="#guide">Hướng dẫn</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="dot-live"></span>
+            Phiên bản mới v2.4.0 • Windows 10 / 11 (64-bit)
+          </div>
+          <h1>
+            Auto Click &amp; Macro <br />
+            <span class="text-neon">Chính xác, Gọn nhẹ</span> cho Windows
+          </h1>
+          <p class="hero-desc">
+            <strong>SmartClick</strong> giúp bạn tự động hóa thao tác nhấp chuột và ghi lại chuỗi hành động (<strong>Record &amp; Playback</strong>) chỉ với một phím tắt. Giao diện trực quan, chạy mượt mà, không quảng cáo và hoàn toàn miễn phí.
+          </p>
+
+          <div class="hero-cta">
+            <a href="downloads/SmartClick-Setup-v2.4.0.zip" download class="btn btn-neon btn-lg js-download-trigger" data-package="SmartClick-Setup-v2.4.0.zip">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Tải SmartClick v2.4.0
+            </a>
+            <a href="#preview" class="btn btn-outline-white btn-lg">
+              Xem giao diện
+            </a>
+          </div>
+
+          <ul class="hero-specs">
+            <li><strong>Phím tắt:</strong> Ctrl + Z / Ctrl + X</li>
+            <li><strong>Macro:</strong> Record &amp; Playback</li>
+            <li><strong>Tốc độ:</strong> Từ 1 ms + Random offset</li>
+            <li><strong>Giấy phép:</strong> Miễn phí 100%</li>
+          </ul>
+        </div>
+
+        <!-- Real Desktop App Screenshot -->
+        <div class="app-preview-wrap" id="preview">
+          <div class="screenshot-frame">
+            <button type="button" class="screenshot-zoom-btn" id="openLightboxBtn" aria-label="Phóng to ảnh giao diện SmartClick">
+              <img
+                src="assets/smartclick-app.png"
+                alt="Giao diện phần mềm SmartClick Auto Click và Macro trên Windows"
+                class="app-screenshot-img"
+              />
+              <span class="zoom-hint">Nhấn để xem cỡ lớn</span>
+            </button>
+          </div>
+          <p class="preview-caption">Ảnh chụp giao diện thực tế của phần mềm <strong>SmartClick</strong> trên Windows.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">1 ms</span>
+          <span class="stat-label">Độ trễ tối thiểu</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">Ctrl + Z / X</span>
+          <span class="stat-label">Bật &amp; Tắt nhanh tức thì</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">2 trong 1</span>
+          <span class="stat-label">Auto Click &amp; Record Playback</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">0 Quảng cáo</span>
+          <span class="stat-label">Sạch sẽ, không phần mềm rác</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (White background for crisp readability) -->
+    <section class="section-white" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tính năng chính</span>
+          <h2>Đơn giản, ổn định và đúng việc bạn cần</h2>
+          <p>Không nhồi nhét hiệu ứng rườm rà, SmartClick tập trung vào độ chính xác, tốc độ phản hồi và khả năng tùy biến nhanh.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Click Interval theo mili-giây</h3>
+            <p>Thiết lập thời gian giữa các lần click từ Giờ, Phút, Giây đến Mili-giây. Hỗ trợ chuột Left / Right / Middle và Single / Double click.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polygon points="10 8 16 12 10 16 10 8" />
+              </svg>
+            </div>
+            <h3>Record &amp; Playback Macro</h3>
+            <p>Chuyển nhanh sang chế độ <strong>Record &amp; Playback</strong> ngay trên màn hình chính để ghi lại thao tác chuột, bàn phím và phát lại tự động.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <line x1="12" y1="3" x2="12" y2="7" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+                <line x1="3" y1="12" x2="7" y2="12" />
+                <line x1="17" y1="12" x2="21" y2="12" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+            </div>
+            <h3>Pick location theo tọa độ</h3>
+            <p>Click theo vị trí con trỏ hiện tại (<em>Current location</em>) hoặc bấm <strong>Pick location</strong> để chọn tọa độ X, Y cố định trên màn hình.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <line x1="6" y1="9" x2="6.01" y2="9" />
+                <line x1="10" y1="9" x2="10.01" y2="9" />
+                <line x1="14" y1="9" x2="14.01" y2="9" />
+                <line x1="18" y1="9" x2="18.01" y2="9" />
+                <line x1="7" y1="15" x2="17" y2="15" />
+              </svg>
+            </div>
+            <h3>Phím tắt tùy biến (Hotkey setting)</h3>
+            <p>Mặc định nhấn <code>Ctrl + Z</code> để Start và <code>Ctrl + X</code> để Stop. Dễ dàng đổi lại tổ hợp phím riêng trong mục <strong>Hotkey setting</strong>.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 3 21 3 21 8" />
+                <line x1="4" y1="20" x2="21" y2="3" />
+                <polyline points="21 16 21 21 16 21" />
+                <line x1="15" y1="15" x2="21" y2="21" />
+                <line x1="4" y1="4" x2="9" y2="9" />
+              </svg>
+            </div>
+            <h3>Random offset +/- ms</h3>
+            <p>Bật tùy chọn <strong>Random offset +/-</strong> (ví dụ ±40 ms) để tạo độ trễ ngẫu nhiên giữa các lần click, giúp thao tác tự nhiên hơn.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 1 21 5 17 9" />
+                <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                <polyline points="7 23 3 19 7 15" />
+                <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+              </svg>
+            </div>
+            <h3>Tùy chọn Repeat linh hoạt</h3>
+            <p>Chọn lặp theo đúng số lần mong muốn (<em>Repeat times</em>) hoặc lặp liên tục cho đến khi bạn bấm dừng (<em>Repeat until stopped</em>).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section (Black & Deep Blue) -->
+    <section class="section-dark" id="download">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag dark">Tải xuống chính thức</span>
+          <h2>Tải SmartClick cho Windows</h2>
+          <p>Phiên bản mới nhất <strong>v2.4.0</strong> • Cập nhật ngày 06/12/2026 • Hỗ trợ Windows 10 &amp; Windows 11 (64-bit)</p>
+        </div>
+
+        <div class="download-single">
+          <div class="download-card recommended">
+            <div class="card-badge">Phiên bản chính thức</div>
+            <div class="dl-title-row">
+              <span class="dl-mono-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </span>
+              <h3>SmartClick (.EXE) — Windows 64-bit</h3>
+            </div>
+            <p class="dl-desc">Đóng gói dạng 1 file <code>SmartClick.exe</code> độc lập (self-contained), giải nén là chạy ngay trên Windows 10/11 mà không cần cài thêm .NET Runtime.</p>
+
+            <ul class="dl-meta">
+              <li><span>Tên file:</span> <code>SmartClick-Setup-v2.4.0.zip</code></li>
+              <li><span>Dung lượng:</span> 56.6 MB</li>
+              <li><span>Yêu cầu:</span> Windows 10 / 11 (x64)</li>
+            </ul>
+
+            <div class="checksum-box">
+              <span>SHA-256:</span>
+              <code id="shaSetup">348c7c438f149be2...f786162ffa31</code>
+              <button type="button" class="copy-btn" data-copy="348c7c438f149be2a0f8305f71dd32f32a79b615505ff31f1025f786162ffa31">Copy</button>
+            </div>
+
+            <a href="downloads/SmartClick-Setup-v2.4.0.zip" download class="btn btn-neon btn-full js-download-trigger" data-package="SmartClick-Setup-v2.4.0.zip">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Tải SmartClick Setup (v2.4.0)
+            </a>
+          </div>
+        </div>
+
+        <!-- Changelog Box -->
+        <div class="changelog-box">
+          <div class="changelog-head">
+            <h4>Nhật ký thay đổi — v2.4.0</h4>
+            <span>Phát hành: 06/12/2026</span>
+          </div>
+          <ul>
+            <li>Cập nhật giao diện Auto Click &amp; nút chuyển nhanh <strong>Record &amp; Playback</strong> tối giản, dễ thao tác.</li>
+            <li>Bổ sung tùy chọn <strong>Random offset +/- ms</strong> ngay trên màn hình chính.</li>
+            <li>Hỗ trợ phím tắt tách biệt <code>Ctrl + Z</code> (Start) / <code>Ctrl + X</code> (Stop) và tùy chỉnh tại <strong>Hotkey setting</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Guide (White background) -->
+    <section class="section-light-blue" id="guide">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Sử dụng nhanh</span>
+          <h2>Chỉ 3 bước để bắt đầu</h2>
+          <p>Không cần kiến thức lập trình, ai cũng có thể cài đặt và chạy trong chưa đầy 1 phút.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Tải xuống &amp; Giải nén</h3>
+            <p>Tải file <code>SmartClick-Setup-v2.4.0.zip</code> ở mục trên, giải nén rồi mở thẳng <code>SmartClick.exe</code> để sử dụng.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Chọn tốc độ &amp; vị trí</h3>
+            <p>Nhập khoảng nghỉ ở <strong>CLICK INTERVAL</strong> (hoặc bấm <strong>Record &amp; Playback</strong> để ghi Macro) và chọn vị trí chuột.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Nhấn Ctrl + Z / Ctrl + X</h3>
+            <p>Nhấn <code>Ctrl + Z</code> để bắt đầu chạy và nhấn <code>Ctrl + X</code> để dừng lại ngay lập tức bất kỳ lúc nào.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-white" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">Câu hỏi thường gặp</span>
+          <h2>Giải đáp thắc mắc</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>SmartClick có miễn phí hoàn toàn không?</summary>
+            <p>Có. Toàn bộ tính năng Auto Click và Record &amp; Playback Macro trên SmartClick đều miễn phí 100%, không giới hạn số lần click hay bắt buộc đăng ký tài khoản.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Tại sao Windows SmartScreen đôi khi hiện cảnh báo khi mở app mới tải?</summary>
+            <p>Các ứng dụng tiện ích độc lập chưa ký chứng chỉ thương mại thường gặp thông báo Windows SmartScreen ở lần chạy đầu tiên. Bạn có thể kiểm tra mã SHA-256 ở mục Tải xuống, sau đó chọn <strong>More info &rarr; Run anyway</strong> nếu đã xác minh đúng file tải từ trang này.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Tôi có thể đổi phím tắt Ctrl + Z và Ctrl + X sang phím khác không?</summary>
+            <p>Được. Ngay bên dưới nút Start trong giao diện SmartClick có nút <strong>Hotkey setting</strong> để bạn tùy chỉnh lại phím tắt bắt đầu và dừng theo thói quen sử dụng.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-icon">
+            <img src="assets/smartclick_logo.png" alt="Logo SmartClick" width="28" height="28" class="brand-logo-img" />
+          </span>
+          <span class="brand-name">Smart<span>Click</span></span>
+        </div>
+        <p>Công cụ Auto Click &amp; Macro gọn nhẹ, chính xác dành cho người dùng Windows.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Tính năng</a>
+        <a href="#preview">Giao diện</a>
+        <a href="#download">Tải xuống</a>
+        <a href="#guide">Hướng dẫn</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 SmartClick Tool. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download Confirmation Modal -->
+  <div class="modal-backdrop" id="downloadModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng hộp thoại">✕</button>
+      <div class="modal-badge">Đang tải xuống</div>
+      <div class="modal-title-row">
+        <img src="assets/smartclick_logo.png" alt="SmartClick" width="32" height="32" class="brand-logo-img" />
+        <h3 id="modalTitle">Cảm ơn bạn đã tải SmartClick!</h3>
+      </div>
+      <p id="modalDesc">Gói cài đặt <strong id="modalPkgName">SmartClick-Setup-v2.4.0.zip</strong> đang được tải về máy của bạn.</p>
+
+      <div class="modal-steps">
+        <p><strong>Hướng dẫn mở nhanh:</strong></p>
+        <ol>
+          <li>Mở thư mục <strong>Downloads</strong> và giải nén file <code>.zip</code>.</li>
+          <li>Chạy tệp <code>SmartClick.exe</code> vừa giải nén.</li>
+          <li>Nhấn <code>Ctrl + Z</code> để Start và <code>Ctrl + X</code> để Stop Auto Click.</li>
+        </ol>
+      </div>
+
+      <div class="modal-actions">
+        <a href="downloads/SmartClick-Setup-v2.4.0.zip" download id="modalRetryLink" class="btn btn-neon">Tải lại nếu chưa tự động tải</a>
+        <button type="button" class="btn btn-outline-white" id="modalOkBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" hidden>
+    <div class="lightbox-box" role="dialog" aria-modal="true" aria-label="Xem ảnh giao diện SmartClick cỡ lớn">
+      <button type="button" class="modal-close" id="lightboxCloseBtn" aria-label="Đóng ảnh">✕</button>
+      <img src="assets/smartclick-app.png" alt="Giao diện phần mềm SmartClick" class="lightbox-img" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
